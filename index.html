@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rumbo · Tareas, notas y hábitos</title>
+<meta name="description" content="Rumbo organiza tus tareas, notas y hábitos en un solo lugar. Funciona sin cuenta y guarda todo en tu navegador.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f766e'/%3E%3Cpath d='M9 22 16 8l7 14-7-4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#view">Saltar al contenido</a>
+<header class="top">
+  <h1 class="brand"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="currentColor"/><path d="M9 22 16 8l7 14-7-4z" fill="#fff"/></svg>Rumbo</h1>
+  <div class="tools">
+    <button class="ghost" data-a="export" type="button">Exportar</button>
+    <button class="ghost" data-a="import" type="button">Importar</button>
+    <input id="file" type="file" accept="application/json" hidden>
+  </div>
+</header>
+<nav class="tabs" aria-label="Secciones">
+  <button data-tab="tareas" type="button">Tareas <span id="c-tareas"></span></button>
+  <button data-tab="notas" type="button">Notas <span id="c-notas"></span></button>
+  <button data-tab="habitos" type="button">Hábitos <span id="c-habitos"></span></button>
+</nav>
+<main id="view" tabindex="-1"></main>
+<p id="toast" class="toast" role="status" aria-live="polite"></p>
+<noscript><p class="toast show">Rumbo necesita JavaScript para funcionar.</p></noscript>
+<script src="js/app.js"></script>
+</body>
+</html>
