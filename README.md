@@ -1,4 +1,4 @@
-<div align="center">
+tu<div align="center">
 
 <img src="images/banner.svg" alt="Rumbo · Tareas, notas y hábitos" width="100%"/>
 
@@ -20,7 +20,7 @@
 
 <br/><br/>
 
-<img src="images/icons/globe2.svg" width="20" height="20" align="absmiddle">&nbsp;<code>SIN CUENTA</code> &nbsp;·&nbsp; <img src="images/icons/phone-fill.svg" width="20" height="20" align="absmiddle">&nbsp;<code>DISEÑO RESPONSIVO</code> &nbsp;·&nbsp; <img src="images/icons/moon-stars-fill.svg" width="20" height="20" align="absmiddle">&nbsp;<code>MODO OSCURO</code>
+<img src="images/globe2.svg" width="20" height="20" align="absmiddle">&nbsp;<code>SIN CUENTA</code> &nbsp;·&nbsp; <img src="images/phone-fill.svg" width="20" height="20" align="absmiddle">&nbsp;<code>DISEÑO RESPONSIVO</code> &nbsp;·&nbsp; <img src="images/moon-stars-fill.svg" width="20" height="20" align="absmiddle">&nbsp;<code>MODO OSCURO</code>
 
 <br/><br/>
 
@@ -28,13 +28,13 @@
 
 <br/>
 
-<img src="images/icons/book-fill.svg" width="16" height="16" align="absmiddle"> <a href="#vision">Visión</a> &nbsp;│&nbsp;
-<img src="images/icons/grid-fill.svg" width="16" height="16" align="absmiddle"> <a href="#modulos">Módulos</a> &nbsp;│&nbsp;
-<img src="images/icons/stars.svg" width="16" height="16" align="absmiddle"> <a href="#caracteristicas">Características</a> &nbsp;│&nbsp;
-<img src="images/icons/diagram-3-fill.svg" width="16" height="16" align="absmiddle"> <a href="#flujo">Flujo</a> &nbsp;│&nbsp;
-<img src="images/icons/palette-fill.svg" width="16" height="16" align="absmiddle"> <a href="#diseno">Diseño</a> &nbsp;│&nbsp;
-<img src="images/icons/terminal-fill.svg" width="16" height="16" align="absmiddle"> <a href="#ejecucion">Ejecutar</a> &nbsp;│&nbsp;
-<img src="images/icons/flag-fill.svg" width="16" height="16" align="absmiddle"> <a href="#roadmap">Roadmap</a>
+<img src="images/book-fill.svg" width="16" height="16" align="absmiddle"> <a href="#vision">Visión</a> &nbsp;│&nbsp;
+<img src="images/grid-fill.svg" width="16" height="16" align="absmiddle"> <a href="#modulos">Módulos</a> &nbsp;│&nbsp;
+<img src="images/stars.svg" width="16" height="16" align="absmiddle"> <a href="#caracteristicas">Características</a> &nbsp;│&nbsp;
+<img src="images/diagram-3-fill.svg" width="16" height="16" align="absmiddle"> <a href="#flujo">Flujo</a> &nbsp;│&nbsp;
+<img src="images/palette-fill.svg" width="16" height="16" align="absmiddle"> <a href="#diseno">Diseño</a> &nbsp;│&nbsp;
+<img src="images/terminal-fill.svg" width="16" height="16" align="absmiddle"> <a href="#ejecucion">Ejecutar</a> &nbsp;│&nbsp;
+<img src="images/flag-fill.svg" width="16" height="16" align="absmiddle"> <a href="#roadmap">Roadmap</a>
 
 </div>
 
@@ -49,10 +49,10 @@ Mucha gente reparte su rutina entre una app de tareas, otra de notas y otra de h
 
 | | PROBLEMA | CÓMO LO RESUELVE RUMBO |
 |:---:|---|---|
-| <img src="images/icons/window-stack.svg" width="20" height="20" align="absmiddle"> | Demasiadas apps para organizarse | Tres módulos en una sola interfaz |
-| <img src="images/icons/shield-lock-fill.svg" width="20" height="20" align="absmiddle"> | Cuentas y datos en manos de terceros | Todo queda en tu navegador, con exportación en JSON |
-| <img src="images/icons/lightning-charge-fill.svg" width="20" height="20" align="absmiddle"> | Apps lentas y pesadas | Sin dependencias, carga al instante |
-| <img src="images/icons/universal-access.svg" width="20" height="20" align="absmiddle"> | Interfaces difíciles de usar con teclado | Navegación completa con teclado y foco visible |
+| <img src="images/window-stack.svg" width="20" height="20" align="absmiddle"> | Demasiadas apps para organizarse | Tres módulos en una sola interfaz |
+| <img src="images/shield-lock-fill.svg" width="20" height="20" align="absmiddle"> | Cuentas y datos en manos de terceros | Todo queda en tu navegador, con exportación en JSON |
+| <img src="images/lightning-charge-fill.svg" width="20" height="20" align="absmiddle"> | Apps lentas y pesadas | Sin dependencias, carga al instante |
+| <img src="images/universal-access.svg" width="20" height="20" align="absmiddle"> | Interfaces difíciles de usar con teclado | Navegación completa con teclado y foco visible |
 
 <img src="images/divider.svg" alt="" width="100%"/>
 
@@ -65,9 +65,9 @@ Mucha gente reparte su rutina entre una app de tareas, otra de notas y otra de h
 
 | | MÓDULO | QUÉ PUEDES HACER |
 |:---:|---|---|
-| <img src="images/icons/check2-square.svg" width="22" height="22" align="absmiddle"> | **Tareas** | Prioridad alta, media o baja · fecha límite · aviso de vencidas · filtros · barra de progreso |
-| <img src="images/icons/journal-text.svg" width="22" height="22" align="absmiddle"> | **Notas** | Crear, buscar por título o contenido y eliminar |
-| <img src="images/icons/calendar-check-fill.svg" width="22" height="22" align="absmiddle"> | **Hábitos** | Marcar los últimos 7 días y seguir tu racha de días seguidos |
+| <img src="images/check2-square.svg" width="22" height="22" align="absmiddle"> | **Tareas** | Prioridad alta, media o baja · fecha límite · aviso de vencidas · filtros · barra de progreso |
+| <img src="images/journal-text.svg" width="22" height="22" align="absmiddle"> | **Notas** | Crear, buscar por título o contenido y eliminar |
+| <img src="images/calendar-check-fill.svg" width="22" height="22" align="absmiddle"> | **Hábitos** | Marcar los últimos 7 días y seguir tu racha de días seguidos |
 
 <img src="images/divider.svg" alt="" width="100%"/>
 
@@ -76,14 +76,14 @@ Mucha gente reparte su rutina entre una app de tareas, otra de notas y otra de h
 
 | | FUNCIÓN | DETALLES |
 |:---:|---|---|
-| <img src="images/icons/download.svg" width="22" height="22" align="absmiddle"> | **Exportar** | Descarga una copia de tus datos en un archivo JSON |
-| <img src="images/icons/upload.svg" width="22" height="22" align="absmiddle"> | **Importar** | Restaura tus datos con validación y confirmación previa |
-| <img src="images/icons/search.svg" width="22" height="22" align="absmiddle"> | **Búsqueda** | Filtra tus notas al escribir |
-| <img src="images/icons/funnel-fill.svg" width="22" height="22" align="absmiddle"> | **Filtros** | Todas, pendientes o hechas |
-| <img src="images/icons/moon-stars-fill.svg" width="22" height="22" align="absmiddle"> | **Modo oscuro** | Se adapta a la preferencia de tu sistema |
-| <img src="images/icons/phone-fill.svg" width="22" height="22" align="absmiddle"> | **Responsivo** | Cómodo en móvil, tablet y escritorio |
-| <img src="images/icons/keyboard-fill.svg" width="22" height="22" align="absmiddle"> | **Accesible** | Teclado, lectores de pantalla y movimiento reducido |
-| <img src="images/icons/shield-lock-fill.svg" width="22" height="22" align="absmiddle"> | **Seguro** | Los textos se escapan antes de mostrarse (sin inyección de HTML) |
+| <img src="images/download.svg" width="22" height="22" align="absmiddle"> | **Exportar** | Descarga una copia de tus datos en un archivo JSON |
+| <img src="images/upload.svg" width="22" height="22" align="absmiddle"> | **Importar** | Restaura tus datos con validación y confirmación previa |
+| <img src="images/search.svg" width="22" height="22" align="absmiddle"> | **Búsqueda** | Filtra tus notas al escribir |
+| <img src="images/funnel-fill.svg" width="22" height="22" align="absmiddle"> | **Filtros** | Todas, pendientes o hechas |
+| <img src="images/moon-stars-fill.svg" width="22" height="22" align="absmiddle"> | **Modo oscuro** | Se adapta a la preferencia de tu sistema |
+| <img src="images/phone-fill.svg" width="22" height="22" align="absmiddle"> | **Responsivo** | Cómodo en móvil, tablet y escritorio |
+| <img src="images/keyboard-fill.svg" width="22" height="22" align="absmiddle"> | **Accesible** | Teclado, lectores de pantalla y movimiento reducido |
+| <img src="images/shield-lock-fill.svg" width="22" height="22" align="absmiddle"> | **Seguro** | Los textos se escapan antes de mostrarse (sin inyección de HTML) |
 
 <img src="images/divider.svg" alt="" width="100%"/>
 
@@ -139,20 +139,20 @@ Variables CSS en [`css/styles.css`](css/styles.css). Tipografía: fuentes del si
 
 | | TECNOLOGÍA | USO |
 |:---:|---|---|
-| <img src="images/icons/filetype-html.svg" width="22" height="22" align="absmiddle"> | HTML5 | Estructura semántica y accesible |
-| <img src="images/icons/filetype-css.svg" width="22" height="22" align="absmiddle"> | CSS3 | Variables, grid, flexbox y modo oscuro |
-| <img src="images/icons/filetype-js.svg" width="22" height="22" align="absmiddle"> | JavaScript ES2020 | Lógica de la app, sin frameworks |
-| <img src="images/icons/hdd-fill.svg" width="22" height="22" align="absmiddle"> | `localStorage` | Persistencia local en el navegador |
+| <img src="images/filetype-html.svg" width="22" height="22" align="absmiddle"> | HTML5 | Estructura semántica y accesible |
+| <img src="images/filetype-css.svg" width="22" height="22" align="absmiddle"> | CSS3 | Variables, grid, flexbox y modo oscuro |
+| <img src="images/filetype-js.svg" width="22" height="22" align="absmiddle"> | JavaScript ES2020 | Lógica de la app, sin frameworks |
+| <img src="images/hdd-fill.svg" width="22" height="22" align="absmiddle"> | `localStorage` | Persistencia local en el navegador |
 
 <details>
-<summary><b><img src="images/icons/shield-lock-fill.svg" width="18" height="18" align="absmiddle"> SEGURIDAD Y ACCESIBILIDAD</b></summary>
+<summary><b><img src="images/shield-lock-fill.svg" width="18" height="18" align="absmiddle"> SEGURIDAD Y ACCESIBILIDAD</b></summary>
 
 <br/>
 
-- <img src="images/icons/code-slash.svg" width="16" height="16" align="absmiddle"> Todo texto del usuario pasa por una función de escape antes de insertarse en el HTML.
-- <img src="images/icons/eye-fill.svg" width="16" height="16" align="absmiddle"> Contraste de color pensado para lectura cómoda y foco visible con teclado.
-- <img src="images/icons/universal-access.svg" width="16" height="16" align="absmiddle"> Botones con etiquetas para lectores de pantalla y áreas táctiles de 44 px.
-- <img src="images/icons/info-circle-fill.svg" width="16" height="16" align="absmiddle"> Respeta `prefers-reduced-motion` y `prefers-color-scheme`.
+- <img src="images/code-slash.svg" width="16" height="16" align="absmiddle"> Todo texto del usuario pasa por una función de escape antes de insertarse en el HTML.
+- <img src="images/eye-fill.svg" width="16" height="16" align="absmiddle"> Contraste de color pensado para lectura cómoda y foco visible con teclado.
+- <img src="images/universal-access.svg" width="16" height="16" align="absmiddle"> Botones con etiquetas para lectores de pantalla y áreas táctiles de 44 px.
+- <img src="images/info-circle-fill.svg" width="16" height="16" align="absmiddle"> Respeta `prefers-reduced-motion` y `prefers-color-scheme`.
 
 </details>
 
@@ -183,9 +183,9 @@ cd rumbo
 python3 -m http.server 5500
 ```
 
-<img src="images/icons/play-circle-fill.svg" width="18" height="18" align="absmiddle"> Abre **<http://localhost:5500>** o, más simple, abre `index.html` en tu navegador.
+<img src="images/play-circle-fill.svg" width="18" height="18" align="absmiddle"> Abre **<http://localhost:5500>** o, más simple, abre `index.html` en tu navegador.
 
-<img src="images/icons/rocket-takeoff-fill.svg" width="18" height="18" align="absmiddle"> **Publicar gratis:** `Settings → Pages → Deploy from branch → main`.
+<img src="images/rocket-takeoff-fill.svg" width="18" height="18" align="absmiddle"> **Publicar gratis:** `Settings → Pages → Deploy from branch → main`.
 
 <img src="images/divider.svg" alt="" width="100%"/>
 
@@ -196,23 +196,23 @@ python3 -m http.server 5500
 
 | | ESTADO | TAREA |
 |:---:|:---:|---|
-| <img src="images/icons/check-circle-fill.svg" width="20" height="20" align="absmiddle"> | Listo | Tareas con prioridad, fecha y progreso |
-| <img src="images/icons/check-circle-fill.svg" width="20" height="20" align="absmiddle"> | Listo | Notas con búsqueda |
-| <img src="images/icons/check-circle-fill.svg" width="20" height="20" align="absmiddle"> | Listo | Hábitos con rachas |
-| <img src="images/icons/check-circle-fill.svg" width="20" height="20" align="absmiddle"> | Listo | Exportar e importar datos |
-| <img src="images/icons/check-circle-fill.svg" width="20" height="20" align="absmiddle"> | Listo | Modo oscuro y accesibilidad |
-| <img src="images/icons/check-circle-fill.svg" width="20" height="20" align="absmiddle"> | Listo | Sin dependencias, listo para GitHub Pages |
-| <img src="images/icons/square.svg" width="20" height="20" align="absmiddle"> | Pendiente | <img src="images/icons/pencil-square.svg" width="16" height="16" align="absmiddle"> Editar tareas y notas |
-| <img src="images/icons/square.svg" width="20" height="20" align="absmiddle"> | Pendiente | <img src="images/icons/bell-fill.svg" width="16" height="16" align="absmiddle"> Recordatorios |
-| <img src="images/icons/square.svg" width="20" height="20" align="absmiddle"> | Pendiente | <img src="images/icons/phone-fill.svg" width="16" height="16" align="absmiddle"> Instalable como PWA |
-| <img src="images/icons/square.svg" width="20" height="20" align="absmiddle"> | Pendiente | <img src="images/icons/list-check.svg" width="16" height="16" align="absmiddle"> Ordenar tareas arrastrando |
+| <img src="images/check-circle-fill.svg" width="20" height="20" align="absmiddle"> | Listo | Tareas con prioridad, fecha y progreso |
+| <img src="images/check-circle-fill.svg" width="20" height="20" align="absmiddle"> | Listo | Notas con búsqueda |
+| <img src="images/check-circle-fill.svg" width="20" height="20" align="absmiddle"> | Listo | Hábitos con rachas |
+| <img src="images/check-circle-fill.svg" width="20" height="20" align="absmiddle"> | Listo | Exportar e importar datos |
+| <img src="images/check-circle-fill.svg" width="20" height="20" align="absmiddle"> | Listo | Modo oscuro y accesibilidad |
+| <img src="images/check-circle-fill.svg" width="20" height="20" align="absmiddle"> | Listo | Sin dependencias, listo para GitHub Pages |
+| <img src="images/square.svg" width="20" height="20" align="absmiddle"> | Pendiente | <img src="images/icons/pencil-square.svg" width="16" height="16" align="absmiddle"> Editar tareas y notas |
+| <img src="images/square.svg" width="20" height="20" align="absmiddle"> | Pendiente | <img src="images/icons/bell-fill.svg" width="16" height="16" align="absmiddle"> Recordatorios |
+| <img src="images/square.svg" width="20" height="20" align="absmiddle"> | Pendiente | <img src="images/icons/phone-fill.svg" width="16" height="16" align="absmiddle"> Instalable como PWA |
+| <img src="images/square.svg" width="20" height="20" align="absmiddle"> | Pendiente | <img src="images/icons/list-check.svg" width="16" height="16" align="absmiddle"> Ordenar tareas arrastrando |
 
 <img src="images/divider.svg" alt="" width="100%"/>
 
 <a id="privacidad"></a>
 <div align="center"><img src="images/section-10.svg" alt="Privacidad" width="100%"/></div>
 
-> <img src="images/icons/shield-lock-fill.svg" width="18" height="18" align="absmiddle"> **Tus datos son tuyos.** Rumbo no tiene servidor ni cuentas. Todo se guarda en el `localStorage` de tu navegador. Si borras los datos del sitio o cambias de dispositivo, los perderás, así que usa **Exportar** para tener una copia.
+> <img src="images/shield-lock-fill.svg" width="18" height="18" align="absmiddle"> **Tus datos son tuyos.** Rumbo no tiene servidor ni cuentas. Todo se guarda en el `localStorage` de tu navegador. Si borras los datos del sitio o cambias de dispositivo, los perderás, así que usa **Exportar** para tener una copia.
 
 <br/>
 
@@ -220,6 +220,6 @@ python3 -m http.server 5500
 
 <img src="images/footer.svg" alt="Rumbo · Hecho con HTML, CSS y JS" width="100%"/>
 
-<sub><img src="images/icons/heart-fill.svg" width="14" height="14" align="absmiddle"> Hecho con cariño · Si te sirvió, deja una <img src="images/icons/stars.svg" width="14" height="14" align="absmiddle"> en el repositorio</sub>
+<sub><img src="images/heart-fill.svg" width="14" height="14" align="absmiddle"> Hecho con cariño · Si te sirvió, deja una <img src="images/stars.svg" width="14" height="14" align="absmiddle"> en el repositorio</sub>
 
 </div>
